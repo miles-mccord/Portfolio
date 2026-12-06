@@ -1,0 +1,217 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(116, 115, 115);
+    margin: 0;
+}
+
+header { /* heading and links on the same line */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header ul { /* positioning links */
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    position: relative;
+    right: 30px;
+}
+
+header a { /* color change of the links */
+    color: rgb(116, 115, 115);
+    text-decoration: none;
+}
+
+header a:hover { /* color change of links when hovered over */
+    font-weight: bolder;
+    color: crimson;
+}
+
+.intro-paragraph { /* styling of the first paragraph */
+    max-width: 600px;
+    text-align: justify;
+    font-size: 1.2em;
+}
+
+.occupation { /* styling for "Software engineer */
+    font-size: 2em;
+    font-weight: bolder;
+}
+
+.profile { /* custom positioning for everything inside the profile class */
+    margin-left: 40px;
+    margin-top: 50px;
+}
+
+.name { /* styling for "Hello! I am Miles McCord" */
+    font-size: 1.5em;
+    color: crimson;
+    position: relative;
+    top: 15px;
+    font-weight: 600;
+}
+
+header h1 { /* positioning for "Miles H. McCord */
+    position: relative;
+    left: 42px;
+}
+
+.overview { /* styling for "about me" */
+    text-align: center;
+    margin-top: 10%;
+    font-size: 3em;
+    font-style: oblique;
+}
+
+.journey { /* columns for the past, present, and future paragraph */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.journey h2 { /* styles for the text "past", "present", and "future" */
+    text-align: center;
+    font-size: 2.3em;
+    color: crimson;
+}
+
+.card p { /* paragraph styling */
+    margin: 0 auto;
+    text-align: justify;
+    max-width: 400px;
+    font-size: 1.2em;
+}
+
+.headings { /* styles for "Projects" */
+    text-align: center;
+    font-size: 3em;
+    font-style: oblique;
+    margin-top: 60px;
+}
+
+
+html {
+    scrollbar-width: none;
+    min-height: 100%;
+    background-color: #000;
+    background-image: url(backgroundportfolio.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contact-links { /* positioning for links */
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+}
+
+.contact-links a { /* styles for links */
+    color: rgb(116, 115, 115);
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+.contact-links a:hover { /* color and style changes when links are hovered over */
+    font-weight: bolder;
+    color: crimson;
+}
+
+@media (max-width: 900px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1,
+    .profile {
+        position: static;
+        margin-left: 0;
+    }
+
+    header h1 {
+        margin: 0;
+    }
+
+    header ul {
+        position: static;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .profile {
+        padding: 0 20px;
+        margin-top: 40px;
+    }
+
+    .intro-paragraph {
+        max-width: 100%;
+    }
+
+    .journey {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .card p {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    header ul {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .profile {
+        padding: 0 16px;
+        margin-top: 25px;
+    }
+
+    .name {
+        top: 0;
+    }
+
+    .occupation {
+        font-size: 1.6em;
+    }
+
+    .intro-paragraph,
+    .card p,
+    .my-projects,
+    .contact-links a {
+        font-size: 1em;
+    }
+
+    .overview,
+    .headings {
+        font-size: 2.2em;
+        margin-top: 60px;
+    }
+
+    .journey h2 {
+        font-size: 2em;
+    }
+
+    .card p {
+        padding: 0 16px;
+    }
+
+    .contact-links {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+}
+
+@media (hover: hover) {
+    html {
+        background-attachment: fixed;
+    }
+}
